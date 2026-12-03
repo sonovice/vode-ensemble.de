@@ -96,6 +96,35 @@ const concerts: Record<string, ConcertEntry[]> = {
       title: "Mosaik – Mozaik – Mozayîk",
       description: <>Tripelkonzert mit türkischer und anatolischer Musik.</>,
     },
+    {
+      datetime: new Date("2027-02-21 17:00"),
+      location: "Paderborn",
+      address: "Deelenhaus | Krämerstraße 8–10 | 33098 Paderborn",
+      title: "Mosaik – Mozaik – Mozayîk",
+      description: <>Tripelkonzert mit türkischer und anatolischer Musik.</>,
+    },
+    {
+      datetime: new Date("2027-03-06 12:45"),
+      location: "Bielefeld",
+      address: "Foyer der HSBI | Interaktion 1 | 33619 Bielefeld",
+      title: "vode Academy beim Bundeskongress Musikunterricht 2027",
+      description: (
+        <>
+          Vorstellung der Arbeitsweisen in der vode Academy und
+          Workshopabschluss mit den Chören des Ratsgymnasiums Bielefeld im
+          Rahmen des{" "}
+          <a
+            href="https://bk-mu.de/programm-2027/rahmenprogramm-2027-in-bielefeld"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-[var(--color-accent)] hover:underline"
+          >
+            Bundeskongress Musikunterricht 2027
+          </a>
+          .
+        </>
+      ),
+    },
   ],
   "2026": [
     {
