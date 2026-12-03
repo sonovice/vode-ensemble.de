@@ -352,6 +352,7 @@ const de: BaseDictionary = {
 			aCappella: "A cappella",
 			saPiano: "SA und Klavier",
 			pianoAccompaniment: "Klavierbegleitung",
+			withPiano: "Mit Klavier",
 		},
 		categories: {
 			rounds: {
@@ -380,9 +381,13 @@ const de: BaseDictionary = {
 				voicing: "Quodlibet in drei Linien",
 				text: "Drei Lines aus verschiedenen Songs, die zusammen zu „Lion“ von Saint Mesa passen. Im Tutorial lernt ihr sie einzeln.",
 			},
+			winterWalk: {
+				voicing: "Vier Gruppen und Vorsänger*in · Akkorde · Claps",
+				text: "Ein Winter-Warm-up aus vier übereinandergeschichteten Patterns, die nacheinander einsetzen. Mit Swing, Claps und Raum zum Improvisieren.",
+			},
 			lovelyDay: {
-				voicing: "Zweistimmig · Akkorde",
-				text: "Ein Warm-up, um Swing-Feeling und -Phrasierung zu trainieren.",
+				voicing: "Zweistimmig · Akkorde · Klavier",
+				text: "Ein Warm-up, um Swing-Feeling und -Phrasierung zu trainieren. Wahlweise a cappella oder mit Klavierbegleitung.",
 			},
 			onYourWay: {
 				voicing: "Einstimmig · Ukulele-Akkorde",

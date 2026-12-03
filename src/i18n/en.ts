@@ -351,6 +351,7 @@ const en: BaseDictionary = {
 			aCappella: "A cappella",
 			saPiano: "SA and piano",
 			pianoAccompaniment: "Piano accompaniment",
+			withPiano: "With piano",
 		},
 		categories: {
 			rounds: {
@@ -379,9 +380,13 @@ const en: BaseDictionary = {
 				voicing: "Quodlibet in three lines",
 				text: "Three lines from different songs that fit together with “Lion” by Saint Mesa. The tutorial teaches them one by one.",
 			},
+			winterWalk: {
+				voicing: "Four groups and a lead singer · chords · claps",
+				text: "A winter warm-up built from four layered patterns that enter one after another, with swing, claps and room to improvise.",
+			},
 			lovelyDay: {
-				voicing: "Two parts · chords",
-				text: "A warm-up for practising swing feel and phrasing.",
+				voicing: "Two parts · chords · piano",
+				text: "A warm-up for practising swing feel and phrasing, a cappella or with piano accompaniment.",
 			},
 			onYourWay: {
 				voicing: "Unison · ukulele chords",
