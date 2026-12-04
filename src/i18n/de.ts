@@ -355,6 +355,10 @@ const de: BaseDictionary = {
 			withPiano: "Mit Klavier",
 		},
 		categories: {
+			warmUps: {
+				title: "Warm-Ups & Co.",
+				text: "Zum Einsingen und Ankommen: kurze Stücke, die Stimme, Rhythmus und Gruppengefühl in Schwung bringen.",
+			},
 			rounds: {
 				title: "Kanons & Quodlibets",
 				text: "Aus einzelnen Teilen zusammengesetzt: schnell gelernt und gut für große Gruppen.",

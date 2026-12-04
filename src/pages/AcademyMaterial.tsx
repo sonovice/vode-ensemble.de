@@ -21,17 +21,9 @@ const chorMachtSchule = { name: "Chor macht Schule 2025", href: "/academy-2025" 
 
 const categories: { key: string; pieces: Piece[] }[] = [
     {
-        key: "rounds",
+        key: "warmUps",
         pieces: [
-            { id: "cloudy-day", key: "cloudyDay", title: "Cloudy Day", credit: "vode academy / Katharina Gärtner", tutorial: "uq88tT1HozU", scores: [{ file: "Cloudy Day - vode academy 2025.pdf", pages: 1 }], usedIn: chorMachtSchule },
-            { id: "the-voice-inside", key: "voiceInside", title: "The Voice Inside", credit: "vode academy / Katharina Gärtner", tutorial: "P-acKt7PhW8", scores: [{ file: "The Voice Inside - vode academy 2025.pdf", pages: 1 }], usedIn: chorMachtSchule },
-            { id: "quodlibet-lion", key: "lion", title: "Quodlibet Lion", credit: "Saint Mesa / Manuel Grunden / Felicitas Ammer / Aurora", tutorial: "wvnHlf83Oz8", scores: [{ file: "Quodlibet Lion - vode academy 2025.pdf", pages: 1 }], usedIn: chorMachtSchule },
             { id: "winter-walk", key: "winterWalk", title: "Winter Walk", credit: "vode academy / Katharina Gärtner, Tobias Hägele", scores: [{ file: "Winter Walk - vode academy.pdf", pages: 1 }] },
-        ],
-    },
-    {
-        key: "songs",
-        pieces: [
             {
                 id: "lovely-day", key: "lovelyDay", title: "Lovely Day", credit: "vode academy / Katharina Gärtner",
                 scores: [
@@ -39,6 +31,19 @@ const categories: { key: string; pieces: Piece[] }[] = [
                     { file: "Lovely Day - mit Klavier - vode academy.pdf", pages: 1, versionKey: "withPiano" },
                 ],
             },
+        ],
+    },
+    {
+        key: "rounds",
+        pieces: [
+            { id: "cloudy-day", key: "cloudyDay", title: "Cloudy Day", credit: "vode academy / Katharina Gärtner", tutorial: "uq88tT1HozU", scores: [{ file: "Cloudy Day - vode academy 2025.pdf", pages: 1 }], usedIn: chorMachtSchule },
+            { id: "the-voice-inside", key: "voiceInside", title: "The Voice Inside", credit: "vode academy / Katharina Gärtner", tutorial: "P-acKt7PhW8", scores: [{ file: "The Voice Inside - vode academy 2025.pdf", pages: 1 }], usedIn: chorMachtSchule },
+            { id: "quodlibet-lion", key: "lion", title: "Quodlibet Lion", credit: "Saint Mesa / Manuel Grunden / Felicitas Ammer / Aurora", tutorial: "wvnHlf83Oz8", scores: [{ file: "Quodlibet Lion - vode academy 2025.pdf", pages: 1 }], usedIn: chorMachtSchule },
+        ],
+    },
+    {
+        key: "songs",
+        pieces: [
             { id: "on-your-way", key: "onYourWay", title: "On Your Way", credit: "vode academy / Felicitas Ammer", scores: [{ file: "On Your Way - vode academy.pdf", pages: 1 }] },
         ],
     },

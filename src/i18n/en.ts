@@ -354,6 +354,10 @@ const en: BaseDictionary = {
 			withPiano: "With piano",
 		},
 		categories: {
+			warmUps: {
+				title: "Warm-ups & more",
+				text: "For warming up and settling in: short pieces that get voices, rhythm and the group going.",
+			},
 			rounds: {
 				title: "Rounds & quodlibets",
 				text: "Built from separate parts: quick to learn and great for large groups.",
