@@ -125,6 +125,14 @@ const concerts: Record<string, ConcertEntry[]> = {
         </>
       ),
     },
+    {
+      datetime: new Date("2027-04-10 19:30"),
+      location: "Hamburg",
+      address: "St. Pauli-Kirche | Pinnasberg 80 | 20359 Hamburg",
+      title: "Doppelkonzert mit SISTAHH",
+      tickets: "https://tixforgigs.shop/en/events/78831",
+      description: <></>,
+    },
   ],
   "2026": [
     {
