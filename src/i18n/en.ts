@@ -35,7 +35,7 @@ const en: BaseDictionary = {
 				kicker: "Exhibition at the Dortmunder U",
 				title: "Winkelmann klappt den U-Turm auf",
 				highlight: "screens, one choir",
-				text: "For the 100th anniversary of the Dortmunder U, film artist Adolf Winkelmann turns the U tower into a film you can walk through. For his exhibition we recorded Winkelmann’s thoughts on the Dortmunder U, set to music by Hans Steingen. Each of us was filmed individually – so our choir sings from 18 screens, and visitors move right through it. The exhibition opens on Friday, 5 March 2027, at 6:30 pm and runs until 15 August on level 6.",
+				text: "For the 100th anniversary of the Dortmunder U, film artist Adolf Winkelmann is showing an exhibition of numerous video and sound installations in the U tower. For one of them we recorded Winkelmann’s thoughts on the Dortmunder U, set to music by Hans Steingen. Each of us was filmed individually – so our choir sings from 18 screens, and visitors move right through it. The exhibition opens on Friday, 5 March 2027, at 6:30 pm and runs until 15 August on level 6.",
 			},
 		},
 	},

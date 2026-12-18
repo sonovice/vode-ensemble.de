@@ -36,7 +36,7 @@ const de: BaseDictionary = {
 				kicker: "Ausstellung im Dortmunder U",
 				title: "Winkelmann klappt den U-Turm auf",
 				highlight: "Bildschirme, ein Chor",
-				text: "Zum 100-jährigen Jubiläum des Dortmunder U verwandelt der Filmkünstler Adolf Winkelmann den U-Turm in einen begehbaren Film. Für seine Ausstellung haben wir Gedanken Winkelmanns zum Dortmunder U eingesungen, vertont von Hans Steingen. Jede:r von uns wurde dafür einzeln gefilmt – so erklingt unser Chor aus 18 Bildschirmen, und die Besucher:innen bewegen sich mitten durch ihn hindurch. Die Ausstellung wird am Freitag, 5. März 2027, um 18:30 Uhr eröffnet und ist bis zum 15. August auf Ebene 6 zu sehen.",
+				text: "Zum 100-jährigen Jubiläum des Dortmunder U zeigt der Filmkünstler Adolf Winkelmann im U-Turm eine Ausstellung mit zahlreichen Video- und Soundinstallationen. Für eine davon haben wir Gedanken Winkelmanns zum Dortmunder U eingesungen, vertont von Hans Steingen. Jede:r von uns wurde dafür einzeln gefilmt – so erklingt unser Chor aus 18 Bildschirmen, und die Besucher:innen bewegen sich mitten durch ihn hindurch. Die Ausstellung wird am Freitag, 5. März 2027, um 18:30 Uhr eröffnet und ist bis zum 15. August auf Ebene 6 zu sehen.",
 			},
 		},
 	},
