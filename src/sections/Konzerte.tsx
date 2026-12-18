@@ -90,13 +90,6 @@ const concerts: Record<string, ConcertEntry[]> = {
   ],
   "2027": [
     {
-      datetime: new Date("2027-02-20 19:00"),
-      location: "Bielefeld",
-      address: "Johanniskirche | Johanniskirchplatz 1 | 33615 Bielefeld",
-      title: "Mosaik – Mozaik – Mozayîk",
-      description: <>Tripelkonzert mit türkischer und anatolischer Musik.</>,
-    },
-    {
       datetime: new Date("2027-02-21 17:00"),
       location: "Paderborn",
       address: "Deelenhaus | Krämerstraße 8–10 | 33098 Paderborn",
