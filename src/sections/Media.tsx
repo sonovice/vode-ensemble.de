@@ -47,9 +47,11 @@ const Media: Component = () => {
     },
   ]);
 
-  const videos = createMemo<{ id: string; title: string; badge?: string; description: string[] }[]>(() => [
+  const videos = createMemo<{ id: string; anchor?: string; title: string; badge?: string; description: string[] }[]>(() => [
     {
       id: "UWVHe51-kG8",
+      // Linked from the news section.
+      anchor: "video-bli-blip",
       title: "Bli-Blip (vode & New York Voices)",
       badge: t("media.nominatedBadge"),
       description: [
@@ -158,7 +160,7 @@ const Media: Component = () => {
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 lg:gap-16">
             <For each={videos()}>
               {(video) => (
-                <div class="bg-[var(--color-surface-alt)] rounded-lg shadow-lg transition-all duration-300 hover:shadow-2xl ring-1 ring-[var(--color-light-text)]/20">
+                <div id={video.anchor} class="scroll-mt-24 bg-[var(--color-surface-alt)] rounded-lg shadow-lg transition-all duration-300 hover:shadow-2xl ring-1 ring-[var(--color-light-text)]/20">
                   <YouTubeEmbed id={video.id} title={video.title} class="rounded-b-none" />
                   <div class="p-6">
                     <Show when={video.badge}>

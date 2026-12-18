@@ -11,6 +11,9 @@ type NewsItem = {
   date: Date;
   // A 16:9 picture. Without one, the highlight fills the picture area.
   image?: string;
+  // CSS object-position for the picture: the part to keep where a wide item
+  // crops it to fill the height beside the text.
+  imageFocus?: string;
   // A big number with a short label, e.g. "4 nominations".
   highlight?: string;
   tags?: string[];
@@ -21,7 +24,9 @@ const newsItems: NewsItem[] = [
   {
     key: "cavaNominations",
     date: new Date("2026-12-18"),
-    image: "/images/video/UWVHe51-kG8.jpg",
+    image: "/images/news/bli-blip.jpg",
+    // Keeps the Bli-Blip lettering on the right in view.
+    imageFocus: "right",
     highlight: "4×",
     tags: [
       "Outstanding Collaborative Video",
@@ -30,7 +35,7 @@ const newsItems: NewsItem[] = [
       "Best Jazz/Big Band Video",
     ],
     links: [
-      { href: "#media", labelKey: "watchVideo" },
+      { href: "#video-bli-blip", labelKey: "watchVideo" },
       { href: "https://casa.org/2027-a-cappella-video-awards-nominees/", labelKey: "allNominees" },
     ],
   },
@@ -48,7 +53,7 @@ const newsItems: NewsItem[] = [
 const isExternal = (href: string) => href.startsWith("http");
 
 const Highlight: Component<{ value: string; label: string | undefined; large?: boolean }> = (props) => (
-  <span class="flex items-baseline gap-3">
+  <span class="flex items-center gap-3">
     <span class={`font-black leading-none ${props.large ? "text-8xl md:text-9xl" : "text-4xl"}`}>{props.value}</span>
     <span class={`font-bold leading-tight ${props.large ? "text-2xl md:text-3xl max-w-[12ch] text-balance" : "text-lg"}`}>{props.label}</span>
   </span>
@@ -76,16 +81,20 @@ const News: Component = () => {
           </h1>
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <For each={visible}>
-              {(item) => {
+              {(item, index) => {
+                // With an odd number of items the newest spans the full width, picture and
+                // text side by side, so a lone item does not leave half the row empty.
+                const wide = index() === 0 && visible.length % 2 === 1;
+                const pictureClass = wide ? "lg:aspect-auto lg:w-1/2 lg:shrink-0" : "";
                 const text = (field: string) => t(`news.items.${item.key}.${field}`);
                 return (
-                  <article class="flex flex-col overflow-hidden bg-[var(--color-surface-alt)] rounded-lg shadow-lg transition-all duration-300 hover:shadow-2xl ring-1 ring-[var(--color-light-text)]/20">
+                  <article class={`flex flex-col ${wide ? "lg:col-span-2 lg:flex-row" : ""} overflow-hidden bg-[var(--color-surface-alt)] rounded-lg shadow-lg transition-all duration-300 hover:shadow-2xl ring-1 ring-[var(--color-light-text)]/20`}>
                     <Show
                       when={item.image}
                       fallback={
                         <Show when={item.highlight}>
                           {(value) => (
-                            <div class="aspect-video flex items-center justify-center p-8 bg-[var(--color-accent)] text-white">
+                            <div class={`aspect-video ${pictureClass} flex items-center justify-center p-8 bg-[var(--color-accent)] text-white`}>
                               <Highlight value={value()} label={text("highlight")} large />
                             </div>
                           )}
@@ -93,8 +102,8 @@ const News: Component = () => {
                       }
                     >
                       {(image) => (
-                        <div class="relative aspect-video">
-                          <img src={image()} alt="" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover" />
+                        <div class={`relative overflow-hidden aspect-video ${pictureClass}`}>
+                          <img src={image()} alt="" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover" style={{ "object-position": item.imageFocus }} />
                           <Show when={item.highlight}>
                             {(value) => (
                               <div class="absolute left-4 bottom-4 rounded-lg px-4 py-2 bg-[var(--color-accent)] text-white shadow-lg">
@@ -105,7 +114,7 @@ const News: Component = () => {
                         </div>
                       )}
                     </Show>
-                    <div class="flex flex-col flex-grow p-6 md:p-8">
+                    <div class={`flex flex-col flex-grow p-6 md:p-8 ${wide ? "lg:p-10" : ""}`}>
                       <p class="text-sm font-semibold uppercase tracking-wider text-[var(--color-accent)] mb-2">
                         {text("kicker")}
                         <span class="text-[var(--color-light-text)]/50">
