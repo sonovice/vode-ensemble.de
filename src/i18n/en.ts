@@ -18,6 +18,27 @@ const en: BaseDictionary = {
 		concerts: "Concerts",
 		listen: "Listen",
 	},
+	news: {
+		sectionTag: "News",
+		title: "What’s new",
+		watchVideo: "Watch the video",
+		allNominees: "All nominees",
+		moreInfo: "About the exhibition",
+		items: {
+			cavaNominations: {
+				kicker: "A Cappella Video Awards 2027",
+				title: "Four nominations: vode × New York Voices",
+				highlight: "nominations",
+				text: "Our video “Bli-Blip” with the legendary New York Voices is nominated in four categories at the Contemporary A Cappella Society’s 2027 A Cappella Video Awards. We’re delighted by this recognition of a project that was more than a year in the making. The winners will be announced in the first quarter of 2027.",
+			},
+			winkelmann: {
+				kicker: "Exhibition at the Dortmunder U",
+				title: "Winkelmann klappt den U-Turm auf",
+				highlight: "screens, one choir",
+				text: "For the 100th anniversary of the Dortmunder U, film artist Adolf Winkelmann turns the U tower into a film you can walk through. For his exhibition we recorded Winkelmann’s thoughts on the Dortmunder U, set to music by Hans Steingen. Each of us was filmed individually – so our choir sings from 18 screens, and visitors move right through it. The exhibition opens on Friday, 5 March 2027, at 6:30 pm and runs until 15 August on level 6.",
+			},
+		},
+	},
 	ensemble: {
 		sectionTag: "About us",
 		title: "The Ensemble",
@@ -200,6 +221,7 @@ const en: BaseDictionary = {
 		},
 	},
 	media: {
+		nominatedBadge: "Nominated · A Cappella Video Awards 2027",
 		sectionTag: "Media",
 		title: "Insights and Press Material",
 		paragraph1:

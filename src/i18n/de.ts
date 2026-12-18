@@ -19,6 +19,27 @@ const de: BaseDictionary = {
 		concerts: "Konzerte",
 		listen: "Reinhören",
 	},
+	news: {
+		sectionTag: "News",
+		title: "Neues von vode",
+		watchVideo: "Video ansehen",
+		allNominees: "Alle Nominierungen",
+		moreInfo: "Zur Ausstellung",
+		items: {
+			cavaNominations: {
+				kicker: "A Cappella Video Awards 2027",
+				title: "Viermal nominiert: vode × New York Voices",
+				highlight: "Nominierungen",
+				text: "Unser gemeinsames Video „Bli-Blip“ mit den legendären New York Voices ist bei den A Cappella Video Awards 2027 der Contemporary A Cappella Society in gleich vier Kategorien nominiert. Wir freuen uns sehr über diese Anerkennung für ein Projekt, das uns über ein Jahr lang begleitet hat. Die Gewinner:innen werden im ersten Quartal 2027 bekanntgegeben.",
+			},
+			winkelmann: {
+				kicker: "Ausstellung im Dortmunder U",
+				title: "Winkelmann klappt den U-Turm auf",
+				highlight: "Bildschirme, ein Chor",
+				text: "Zum 100-jährigen Jubiläum des Dortmunder U verwandelt der Filmkünstler Adolf Winkelmann den U-Turm in einen begehbaren Film. Für seine Ausstellung haben wir Gedanken Winkelmanns zum Dortmunder U eingesungen, vertont von Hans Steingen. Jede:r von uns wurde dafür einzeln gefilmt – so erklingt unser Chor aus 18 Bildschirmen, und die Besucher:innen bewegen sich mitten durch ihn hindurch. Die Ausstellung wird am Freitag, 5. März 2027, um 18:30 Uhr eröffnet und ist bis zum 15. August auf Ebene 6 zu sehen.",
+			},
+		},
+	},
 	ensemble: {
 		sectionTag: "Über uns",
 		title: "Das Ensemble",
@@ -201,6 +222,7 @@ const de: BaseDictionary = {
 		},
 	},
 	media: {
+		nominatedBadge: "Nominiert · A Cappella Video Awards 2027",
 		sectionTag: "Medien",
 		title: "Einblicke und Pressematerial",
 		paragraph1:

@@ -19,6 +19,7 @@ export type DictionaryModule = {
 export type BaseDictionary = {
 	nav: DictionaryModule;
 	hero?: DictionaryModule;
+	news?: DictionaryModule;
 	ensemble?: DictionaryModule;
 	concerts?: DictionaryModule;
 	academy?: DictionaryModule;

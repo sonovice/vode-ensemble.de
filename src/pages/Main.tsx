@@ -1,5 +1,6 @@
 import type { Component } from "solid-js"
 import Hero from "../sections/Hero"
+import News from "../sections/News";
 import Ensemble from "../sections/Ensemble";
 import Concerts from "../sections/Konzerte";
 import Media from "../sections/Media";
@@ -11,6 +12,7 @@ const Main: Component = () => {
     return (
         <>
             <Hero />
+            <News />
             <Ensemble />
             <Concerts />
             <Academy />

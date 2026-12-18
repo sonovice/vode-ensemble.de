@@ -1,4 +1,4 @@
-import { type Component, For, createMemo } from "solid-js";
+import { type Component, For, Show, createMemo } from "solid-js";
 import { useI18n } from "../i18n";
 import YouTubeEmbed from "../components/YouTubeEmbed";
 
@@ -47,10 +47,11 @@ const Media: Component = () => {
     },
   ]);
 
-  const videos = createMemo(() => [
+  const videos = createMemo<{ id: string; title: string; badge?: string; description: string[] }[]>(() => [
     {
       id: "UWVHe51-kG8",
       title: "Bli-Blip (vode & New York Voices)",
+      badge: t("media.nominatedBadge"),
       description: [
         "Original Arrangement: Darmon Meader & Michael Abene",
         `A cappella Arrangement: Manuel Grunden`,
@@ -160,6 +161,14 @@ const Media: Component = () => {
                 <div class="bg-[var(--color-surface-alt)] rounded-lg shadow-lg transition-all duration-300 hover:shadow-2xl ring-1 ring-[var(--color-light-text)]/20">
                   <YouTubeEmbed id={video.id} title={video.title} class="rounded-b-none" />
                   <div class="p-6">
+                    <Show when={video.badge}>
+                      <a
+                        href="#news"
+                        class="inline-block mb-3 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-[var(--color-accent)] text-white hover:bg-[var(--color-accent-hover)] transition-colors"
+                      >
+                        {video.badge}
+                      </a>
+                    </Show>
                     <h3 class="text-xl font-semibold mb-2 text-[var(--color-light-text)]">
                       {video.title}
                     </h3>
