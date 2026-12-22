@@ -94,6 +94,7 @@ const concerts: Record<string, ConcertEntry[]> = {
       location: "Paderborn",
       address: "Deelenhaus | Krämerstraße 8–10 | 33098 Paderborn",
       title: "Mosaik – Mozaik – Mozayîk",
+      tickets: "https://deelenhaus.ticket.io/zmxRurbG/",
       description: <>Tripelkonzert mit türkischer und anatolischer Musik.</>,
     },
     {
